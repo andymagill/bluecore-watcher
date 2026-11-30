@@ -1,13 +1,13 @@
 {
   "entries": [],
-  "generatedAt": "2026-11-24T22:05:28.967Z",
-  "runId": "2026-11-24T22-05-20-462Z-8c4a249",
+  "generatedAt": "2026-11-30T22:06:56.323Z",
+  "runId": "2026-11-30T22-06-30-482Z-1c36034",
   "schemaVersion": 1,
   "summary": {
     "degraded": 0,
     "failed": 0,
     "ok": 13,
-    "oldestDataAgeHours": 0,
+    "oldestDataAgeHours": 0.01,
     "targets": 13,
     "targetsPastCeiling": 0
   }
