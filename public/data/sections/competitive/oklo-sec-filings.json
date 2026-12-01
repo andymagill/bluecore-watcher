@@ -3,23 +3,23 @@
     {
       "delta": {
         "absolute": 0,
-        "changedAt": "2026-11-30T22:06:34.233Z",
+        "changedAt": "2026-12-01T22:07:06.993Z",
         "direction": "up",
         "kind": "scalar",
         "percent": 0,
-        "previousExtractedAt": "2026-11-24T22:05:22.521Z",
-        "previousValue": "4/A"
+        "previousExtractedAt": "2026-11-30T22:06:34.233Z",
+        "previousValue": "144"
       },
-      "displayValue": "144",
+      "displayValue": "4",
       "failingSince": null,
       "key": "latest_filing_form",
       "label": "Latest Filing Type",
       "presenter": "markdown",
       "provenance": {
         "anchor": "https://data.sec.gov/submissions/CIK0001849056.json#$.filings.recent.form[0]",
-        "contentHash": "sha256:5ec1a0c99d428601ce42b407ae9c675e0836a8ba591c8ca6e2a2cf5563d97ff0",
-        "extractedAt": "2026-11-30T22:06:34.233Z",
-        "rawText": "144",
+        "contentHash": "sha256:4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a",
+        "extractedAt": "2026-12-01T22:07:06.993Z",
+        "rawText": "4",
         "sourceUrl": "https://data.sec.gov/submissions/CIK0001849056.json"
       },
       "status": "ok",
@@ -28,28 +28,28 @@
         "passed": true,
         "warnings": []
       },
-      "value": "144"
+      "value": "4"
     },
     {
       "delta": {
         "absolute": 0,
-        "changedAt": "2026-11-30T22:06:34.233Z",
+        "changedAt": "2026-12-01T22:07:06.993Z",
         "direction": "up",
         "kind": "scalar",
         "percent": 0,
-        "previousExtractedAt": "2026-11-24T22:05:22.522Z",
-        "previousValue": "2026-11-24T00:00:00.000Z"
+        "previousExtractedAt": "2026-11-30T22:06:34.233Z",
+        "previousValue": "2026-11-30T00:00:00.000Z"
       },
-      "displayValue": "30 Nov 2026",
+      "displayValue": "01 Dec 2026",
       "failingSince": null,
       "key": "latest_filing_date",
       "label": "Latest Filing Date",
       "presenter": "metric",
       "provenance": {
         "anchor": "https://data.sec.gov/submissions/CIK0001849056.json#$.filings.recent.filingDate[0]",
-        "contentHash": "sha256:e0b7c44611a45c9d5d063bcbe6cd59728fd22547b001f20631d3fa8a6a18af17",
-        "extractedAt": "2026-11-30T22:06:34.233Z",
-        "rawText": "2026-11-30",
+        "contentHash": "sha256:50282632e318d12a748762e16b408ef6de64b4e3c2f987ac1e247a27c9314de7",
+        "extractedAt": "2026-12-01T22:07:06.993Z",
+        "rawText": "2026-12-01",
         "sourceUrl": "https://data.sec.gov/submissions/CIK0001849056.json"
       },
       "status": "ok",
@@ -58,7 +58,7 @@
         "passed": true,
         "warnings": []
       },
-      "value": "2026-11-30T00:00:00.000Z"
+      "value": "2026-12-01T00:00:00.000Z"
     },
     {
       "delta": {
@@ -78,7 +78,7 @@
       "provenance": {
         "anchor": "https://data.sec.gov/submissions/CIK0001849056.json#index@4:$.filings.recent.form[?(@ === \"8-K\")]~ items:$.filings.recent.items[4] date:$.filings.recent.filingDate[4] acc:$.filings.recent.accessionNumber[4] doc:$.filings.recent.primaryDocument[4]",
         "contentHash": "sha256:c793106fea4b427970b45ca544926af54ec781c37ae0673a6553ff7cd6bcfa1a",
-        "extractedAt": "2026-11-30T22:06:34.234Z",
+        "extractedAt": "2026-12-01T22:07:06.993Z",
         "rawText": "{\"acc\":\"0001849056-26-000055\",\"date\":\"2026-11-17\",\"doc\":\"oklo-20261111.htm\",\"items\":\"1.01,9.01\"}",
         "sourceUrl": "https://data.sec.gov/submissions/CIK0001849056.json"
       },
@@ -94,12 +94,12 @@
   "entityId": "oklo-inc",
   "label": "Oklo Inc. — Latest SEC Filing",
   "run": {
-    "completedAt": "2026-11-30T22:06:34.237Z",
-    "durationMs": 114,
+    "completedAt": "2026-12-01T22:07:06.997Z",
+    "durationMs": 336,
     "httpStatus": 200,
     "renderer": "static",
-    "runId": "2026-11-30T22-06-30-482Z-1c36034",
-    "startedAt": "2026-11-30T22:06:34.123Z",
+    "runId": "2026-12-01T22-07-04-872Z-0cd167b",
+    "startedAt": "2026-12-01T22:07:06.661Z",
     "status": "ok"
   },
   "schemaVersion": 1,
