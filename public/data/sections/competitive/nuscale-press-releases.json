@@ -3,18 +3,18 @@
     {
       "delta": {
         "added": [
-          "{\"date\":\"Wed, 18 Nov 2026 11:50:02 GMT\",\"link\":\"https://www.nuscalepower.com/press-releases/2026/nuscale-power-implements-everstars-gordian-ai-platform-to-accelerate-commercial-reactor-deployment\",\"title\":\"NuScale Power Implements Everstar’s Gordian AI Platform to Accelerate Commercial Reactor Deployment\"}"
+          "{\"date\":\"Fri, 04 Dec 2026 11:50:01 GMT\",\"link\":\"https://www.nuscalepower.com/press-releases/2026/missouri-st-and-nuscale-power-to-collaborate-in-the-pursuit-of-advancing-nuclear-research-and-workforce-training\",\"title\":\"Missouri S&T and NuScale Power to Collaborate in the Pursuit of Advancing Nuclear Research and Workforce Training\"}"
         ],
-        "changedAt": "2026-11-18T22:05:38.553Z",
+        "changedAt": "2026-12-04T22:04:36.365Z",
         "count": 3,
         "kind": "set",
         "previousCount": 3,
         "removed": []
       },
       "displayValue": [
+        "[Missouri S&T and NuScale Power to Collaborate in the Pursuit of Advancing Nuclear Research and Workforce Training](https://www.nuscalepower.com/press-releases/2026/missouri-st-and-nuscale-power-to-collaborate-in-the-pursuit-of-advancing-nuclear-research-and-workforce-training) — 04 Dec 2026",
         "[NuScale Power Implements Everstar’s Gordian AI Platform to Accelerate Commercial Reactor Deployment](https://www.nuscalepower.com/press-releases/2026/nuscale-power-implements-everstars-gordian-ai-platform-to-accelerate-commercial-reactor-deployment) — 18 Nov 2026",
-        "[NuScale Power Reports Third Quarter 2026 Results](https://www.nuscalepower.com/press-releases/2026/nuscale-power-reports-third-quarter-2026-results) — 05 Nov 2026",
-        "[NuScale Power and Doosan Enerbility Sign Agreement for Manufacturing of NuScale Power Module™](https://www.nuscalepower.com/press-releases/2026/nuscale-power-and-doosan-enerbility-sign-agreement-for-manufacturing-of-nuscale-power-module) — 29 Oct 2026"
+        "[NuScale Power Reports Third Quarter 2026 Results](https://www.nuscalepower.com/press-releases/2026/nuscale-power-reports-third-quarter-2026-results) — 05 Nov 2026"
       ],
       "failingSince": null,
       "key": "recent_releases",
@@ -26,12 +26,12 @@
           "https://www.nuscalepower.com/press-releases/rss.xml#rss > channel > item:nth-of-type(2)",
           "https://www.nuscalepower.com/press-releases/rss.xml#rss > channel > item:nth-of-type(3)"
         ],
-        "contentHash": "sha256:5c4bc079c26539a8faea7df273ff2328a004fed37338fb7f473ae1343a2f98ca",
-        "extractedAt": "2026-12-03T22:06:25.653Z",
+        "contentHash": "sha256:7b22615a23dcd60efe7c06c61f35c5925fb388c74f8f1c98d128994c72522c55",
+        "extractedAt": "2026-12-04T22:04:36.365Z",
         "rawText": [
+          "{\"date\":\"Fri, 04 Dec 2026 11:50:01 GMT\",\"link\":\"https://www.nuscalepower.com/press-releases/2026/missouri-st-and-nuscale-power-to-collaborate-in-the-pursuit-of-advancing-nuclear-research-and-workforce-training\",\"title\":\"Missouri S&T and NuScale Power to Collaborate in the Pursuit of Advancing Nuclear Research and Workforce Training\"}",
           "{\"date\":\"Wed, 18 Nov 2026 11:50:02 GMT\",\"link\":\"https://www.nuscalepower.com/press-releases/2026/nuscale-power-implements-everstars-gordian-ai-platform-to-accelerate-commercial-reactor-deployment\",\"title\":\"NuScale Power Implements Everstar’s Gordian AI Platform to Accelerate Commercial Reactor Deployment\"}",
-          "{\"date\":\"Thu, 05 Nov 2026 21:15:02 GMT\",\"link\":\"https://www.nuscalepower.com/press-releases/2026/nuscale-power-reports-third-quarter-2026-results\",\"title\":\"NuScale Power Reports Third Quarter 2026 Results\"}",
-          "{\"date\":\"Thu, 29 Oct 2026 10:50:01 GMT\",\"link\":\"https://www.nuscalepower.com/press-releases/2026/nuscale-power-and-doosan-enerbility-sign-agreement-for-manufacturing-of-nuscale-power-module\",\"title\":\"NuScale Power and Doosan Enerbility Sign Agreement for Manufacturing of NuScale Power Module™\"}"
+          "{\"date\":\"Thu, 05 Nov 2026 21:15:02 GMT\",\"link\":\"https://www.nuscalepower.com/press-releases/2026/nuscale-power-reports-third-quarter-2026-results\",\"title\":\"NuScale Power Reports Third Quarter 2026 Results\"}"
         ],
         "sourceUrl": "https://www.nuscalepower.com/press-releases/rss.xml"
       },
@@ -42,31 +42,31 @@
         "warnings": []
       },
       "value": [
+        "[Missouri S&T and NuScale Power to Collaborate in the Pursuit of Advancing Nuclear Research and Workforce Training](https://www.nuscalepower.com/press-releases/2026/missouri-st-and-nuscale-power-to-collaborate-in-the-pursuit-of-advancing-nuclear-research-and-workforce-training) — 04 Dec 2026",
         "[NuScale Power Implements Everstar’s Gordian AI Platform to Accelerate Commercial Reactor Deployment](https://www.nuscalepower.com/press-releases/2026/nuscale-power-implements-everstars-gordian-ai-platform-to-accelerate-commercial-reactor-deployment) — 18 Nov 2026",
-        "[NuScale Power Reports Third Quarter 2026 Results](https://www.nuscalepower.com/press-releases/2026/nuscale-power-reports-third-quarter-2026-results) — 05 Nov 2026",
-        "[NuScale Power and Doosan Enerbility Sign Agreement for Manufacturing of NuScale Power Module™](https://www.nuscalepower.com/press-releases/2026/nuscale-power-and-doosan-enerbility-sign-agreement-for-manufacturing-of-nuscale-power-module) — 29 Oct 2026"
+        "[NuScale Power Reports Third Quarter 2026 Results](https://www.nuscalepower.com/press-releases/2026/nuscale-power-reports-third-quarter-2026-results) — 05 Nov 2026"
       ]
     },
     {
       "delta": {
         "absolute": 0,
-        "changedAt": "2026-11-18T22:05:38.554Z",
+        "changedAt": "2026-12-04T22:04:36.366Z",
         "direction": "up",
         "kind": "scalar",
         "percent": 0,
-        "previousExtractedAt": "2026-11-17T22:05:21.943Z",
-        "previousValue": "2026-11-05T21:15:02.000Z"
+        "previousExtractedAt": "2026-12-03T22:06:25.655Z",
+        "previousValue": "2026-11-18T11:50:02.000Z"
       },
-      "displayValue": "18 Nov 2026",
+      "displayValue": "04 Dec 2026",
       "failingSince": null,
       "key": "latest_release_date",
       "label": "Latest Release Date",
       "presenter": "metric",
       "provenance": {
         "anchor": "https://www.nuscalepower.com/press-releases/rss.xml#rss > channel > item:nth-of-type(1) > pubDate",
-        "contentHash": "sha256:fb308202c6e1d34babf01bdcd430d050d4c47845903f45a9c07886c441b364f6",
-        "extractedAt": "2026-12-03T22:06:25.655Z",
-        "rawText": "Wed, 18 Nov 2026 11:50:02 GMT",
+        "contentHash": "sha256:3920aa6f298d72a27c210843abfb6c4b9f405dc7e1ab1369f2a348d62fd827a2",
+        "extractedAt": "2026-12-04T22:04:36.366Z",
+        "rawText": "Fri, 04 Dec 2026 11:50:01 GMT",
         "sourceUrl": "https://www.nuscalepower.com/press-releases/rss.xml"
       },
       "status": "ok",
@@ -75,18 +75,18 @@
         "passed": true,
         "warnings": []
       },
-      "value": "2026-11-18T11:50:02.000Z"
+      "value": "2026-12-04T11:50:01.000Z"
     }
   ],
   "entityId": "nuscale-power",
   "label": "NuScale Power Corporation — Latest Press Releases",
   "run": {
-    "completedAt": "2026-12-03T22:06:25.656Z",
-    "durationMs": 227,
+    "completedAt": "2026-12-04T22:04:36.366Z",
+    "durationMs": 313,
     "httpStatus": 200,
     "renderer": "static",
-    "runId": "2026-12-03T22-06-04-273Z-b1842e8",
-    "startedAt": "2026-12-03T22:06:25.429Z",
+    "runId": "2026-12-04T22-04-31-327Z-2d71575",
+    "startedAt": "2026-12-04T22:04:36.053Z",
     "status": "ok"
   },
   "schemaVersion": 1,
