@@ -3,18 +3,18 @@
     {
       "delta": {
         "added": [
-          "{\"date\":\"Fri, 04 Dec 2026 21:00:00 GMT\",\"link\":\"https://oklo.com/newsroom/oklo-deep-isolation-occlusion-and-zeeco-showcase-novel-spent-fuel-disposal-approach-in-oklahoma\",\"title\":\"Oklo, Deep Isolation, Occlusion, and Zeeco Showcase Novel Spent Fuel Disposal Approach in Oklahoma Cold Pilot\"}"
+          "{\"date\":\"Mon, 07 Dec 2026 12:30:00 GMT\",\"link\":\"https://oklo.com/newsroom/oklo-signs-first-major-isotope-supply-contracts-with-zeno-power-to-fuel-space-nuclear-batteries\",\"title\":\"Oklo Signs First Major Isotope Supply Contracts with Zeno Power to Fuel Space Nuclear Batteries\"}"
         ],
-        "changedAt": "2026-12-04T22:04:36.050Z",
+        "changedAt": "2026-12-07T22:05:17.906Z",
         "count": 3,
         "kind": "set",
         "previousCount": 3,
         "removed": []
       },
       "displayValue": [
+        "[Oklo Signs First Major Isotope Supply Contracts with Zeno Power to Fuel Space Nuclear Batteries](https://oklo.com/newsroom/oklo-signs-first-major-isotope-supply-contracts-with-zeno-power-to-fuel-space-nuclear-batteries) — 07 Dec 2026",
         "[Oklo, Deep Isolation, Occlusion, and Zeeco Showcase Novel Spent Fuel Disposal Approach in Oklahoma Cold Pilot](https://oklo.com/newsroom/oklo-deep-isolation-occlusion-and-zeeco-showcase-novel-spent-fuel-disposal-approach-in-oklahoma) — 04 Dec 2026",
-        "[Oklo, Centrus Secure Fuel Supply for Aurora Powerhouse Deployment in Ohio](https://oklo.com/newsroom/oklo-centrus-secure-fuel-supply-for-aurora-powerhouse-deployment-in-ohio) — 12 Nov 2026",
-        "[Oklo’s Groves\\-1 to Begin Research and Demonstration Phase after being Cleared by U\\.S\\. Department of Energy for Unrestricted Operations](https://oklo.com/newsroom/oklos-groves-1-to-begin-research-and-demonstration-phase-after-being-cleared-by-u-s-department-o) — 11 Nov 2026"
+        "[Oklo, Centrus Secure Fuel Supply for Aurora Powerhouse Deployment in Ohio](https://oklo.com/newsroom/oklo-centrus-secure-fuel-supply-for-aurora-powerhouse-deployment-in-ohio) — 12 Nov 2026"
       ],
       "failingSince": null,
       "key": "recent_releases",
@@ -26,12 +26,12 @@
           "https://oklo.com/newsroom/rss.xml#rss > channel > item:nth-of-type(2)",
           "https://oklo.com/newsroom/rss.xml#rss > channel > item:nth-of-type(3)"
         ],
-        "contentHash": "sha256:0eef07151a1766ba13812bca64394a96fc1e3b0a9dc897222383e5bb2346eb19",
-        "extractedAt": "2026-12-04T22:04:36.050Z",
+        "contentHash": "sha256:b9db1f25f93486d223e203b1a52a0641ff7ce08fc089ca82f9ddfba51ad4e901",
+        "extractedAt": "2026-12-07T22:05:17.906Z",
         "rawText": [
+          "{\"date\":\"Mon, 07 Dec 2026 12:30:00 GMT\",\"link\":\"https://oklo.com/newsroom/oklo-signs-first-major-isotope-supply-contracts-with-zeno-power-to-fuel-space-nuclear-batteries\",\"title\":\"Oklo Signs First Major Isotope Supply Contracts with Zeno Power to Fuel Space Nuclear Batteries\"}",
           "{\"date\":\"Fri, 04 Dec 2026 21:00:00 GMT\",\"link\":\"https://oklo.com/newsroom/oklo-deep-isolation-occlusion-and-zeeco-showcase-novel-spent-fuel-disposal-approach-in-oklahoma\",\"title\":\"Oklo, Deep Isolation, Occlusion, and Zeeco Showcase Novel Spent Fuel Disposal Approach in Oklahoma Cold Pilot\"}",
-          "{\"date\":\"Thu, 12 Nov 2026 12:30:00 GMT\",\"link\":\"https://oklo.com/newsroom/oklo-centrus-secure-fuel-supply-for-aurora-powerhouse-deployment-in-ohio\",\"title\":\"Oklo, Centrus Secure Fuel Supply for Aurora Powerhouse Deployment in Ohio\"}",
-          "{\"date\":\"Wed, 11 Nov 2026 12:30:00 GMT\",\"link\":\"https://oklo.com/newsroom/oklos-groves-1-to-begin-research-and-demonstration-phase-after-being-cleared-by-u-s-department-o\",\"title\":\"Oklo’s Groves-1 to Begin Research and Demonstration Phase after being Cleared by U.S. Department of Energy for Unrestricted Operations\"}"
+          "{\"date\":\"Thu, 12 Nov 2026 12:30:00 GMT\",\"link\":\"https://oklo.com/newsroom/oklo-centrus-secure-fuel-supply-for-aurora-powerhouse-deployment-in-ohio\",\"title\":\"Oklo, Centrus Secure Fuel Supply for Aurora Powerhouse Deployment in Ohio\"}"
         ],
         "sourceUrl": "https://oklo.com/newsroom/rss.xml"
       },
@@ -42,31 +42,31 @@
         "warnings": []
       },
       "value": [
+        "[Oklo Signs First Major Isotope Supply Contracts with Zeno Power to Fuel Space Nuclear Batteries](https://oklo.com/newsroom/oklo-signs-first-major-isotope-supply-contracts-with-zeno-power-to-fuel-space-nuclear-batteries) — 07 Dec 2026",
         "[Oklo, Deep Isolation, Occlusion, and Zeeco Showcase Novel Spent Fuel Disposal Approach in Oklahoma Cold Pilot](https://oklo.com/newsroom/oklo-deep-isolation-occlusion-and-zeeco-showcase-novel-spent-fuel-disposal-approach-in-oklahoma) — 04 Dec 2026",
-        "[Oklo, Centrus Secure Fuel Supply for Aurora Powerhouse Deployment in Ohio](https://oklo.com/newsroom/oklo-centrus-secure-fuel-supply-for-aurora-powerhouse-deployment-in-ohio) — 12 Nov 2026",
-        "[Oklo’s Groves\\-1 to Begin Research and Demonstration Phase after being Cleared by U\\.S\\. Department of Energy for Unrestricted Operations](https://oklo.com/newsroom/oklos-groves-1-to-begin-research-and-demonstration-phase-after-being-cleared-by-u-s-department-o) — 11 Nov 2026"
+        "[Oklo, Centrus Secure Fuel Supply for Aurora Powerhouse Deployment in Ohio](https://oklo.com/newsroom/oklo-centrus-secure-fuel-supply-for-aurora-powerhouse-deployment-in-ohio) — 12 Nov 2026"
       ]
     },
     {
       "delta": {
         "absolute": 0,
-        "changedAt": "2026-12-04T22:04:36.051Z",
+        "changedAt": "2026-12-07T22:05:17.908Z",
         "direction": "up",
         "kind": "scalar",
         "percent": 0,
-        "previousExtractedAt": "2026-12-03T22:06:25.427Z",
-        "previousValue": "2026-11-12T12:30:00.000Z"
+        "previousExtractedAt": "2026-12-04T22:04:36.051Z",
+        "previousValue": "2026-12-04T21:00:00.000Z"
       },
-      "displayValue": "04 Dec 2026",
+      "displayValue": "07 Dec 2026",
       "failingSince": null,
       "key": "latest_release_date",
       "label": "Latest Release Date",
       "presenter": "metric",
       "provenance": {
         "anchor": "https://oklo.com/newsroom/rss.xml#rss > channel > item:nth-of-type(1) > pubDate",
-        "contentHash": "sha256:2058c148d3d9d1ed373f9c72bd9a20a48f67e0c4805f886f0a0e838dad94f7dc",
-        "extractedAt": "2026-12-04T22:04:36.051Z",
-        "rawText": "Fri, 04 Dec 2026 21:00:00 GMT",
+        "contentHash": "sha256:cf22b302ec1d48efea7655e6dbe4754c8e91ae4c9094254cfce05567fa340601",
+        "extractedAt": "2026-12-07T22:05:17.908Z",
+        "rawText": "Mon, 07 Dec 2026 12:30:00 GMT",
         "sourceUrl": "https://oklo.com/newsroom/rss.xml"
       },
       "status": "ok",
@@ -75,18 +75,18 @@
         "passed": true,
         "warnings": []
       },
-      "value": "2026-12-04T21:00:00.000Z"
+      "value": "2026-12-07T12:30:00.000Z"
     }
   ],
   "entityId": "oklo-inc",
   "label": "Oklo Inc. — Latest Press Releases",
   "run": {
-    "completedAt": "2026-12-04T22:04:36.053Z",
-    "durationMs": 495,
+    "completedAt": "2026-12-07T22:05:17.909Z",
+    "durationMs": 382,
     "httpStatus": 200,
     "renderer": "static",
-    "runId": "2026-12-04T22-04-31-327Z-2d71575",
-    "startedAt": "2026-12-04T22:04:35.558Z",
+    "runId": "2026-12-07T22-05-11-597Z-076affd",
+    "startedAt": "2026-12-07T22:05:17.527Z",
     "status": "ok"
   },
   "schemaVersion": 1,
