@@ -3,18 +3,18 @@
     {
       "delta": {
         "added": [
-          "{\"date\":\"Fri, 04 Dec 2026 11:50:01 GMT\",\"link\":\"https://www.nuscalepower.com/press-releases/2026/missouri-st-and-nuscale-power-to-collaborate-in-the-pursuit-of-advancing-nuclear-research-and-workforce-training\",\"title\":\"Missouri S&T and NuScale Power to Collaborate in the Pursuit of Advancing Nuclear Research and Workforce Training\"}"
+          "{\"date\":\"Thu, 10 Dec 2026 11:50:01 GMT\",\"link\":\"https://www.nuscalepower.com/press-releases/nuscale-power-comments-on-doice%C8%99ti-smr-project-status\",\"title\":\"NuScale Power Comments on Doicești SMR Project Status\"}"
         ],
-        "changedAt": "2026-12-04T22:04:36.365Z",
+        "changedAt": "2026-12-10T22:06:46.104Z",
         "count": 3,
         "kind": "set",
         "previousCount": 3,
         "removed": []
       },
       "displayValue": [
+        "[NuScale Power Comments on Doicești SMR Project Status](https://www.nuscalepower.com/press-releases/nuscale-power-comments-on-doice%C8%99ti-smr-project-status) — 10 Dec 2026",
         "[Missouri S&T and NuScale Power to Collaborate in the Pursuit of Advancing Nuclear Research and Workforce Training](https://www.nuscalepower.com/press-releases/2026/missouri-st-and-nuscale-power-to-collaborate-in-the-pursuit-of-advancing-nuclear-research-and-workforce-training) — 04 Dec 2026",
-        "[NuScale Power Implements Everstar’s Gordian AI Platform to Accelerate Commercial Reactor Deployment](https://www.nuscalepower.com/press-releases/2026/nuscale-power-implements-everstars-gordian-ai-platform-to-accelerate-commercial-reactor-deployment) — 18 Nov 2026",
-        "[NuScale Power Reports Third Quarter 2026 Results](https://www.nuscalepower.com/press-releases/2026/nuscale-power-reports-third-quarter-2026-results) — 05 Nov 2026"
+        "[NuScale Power Implements Everstar’s Gordian AI Platform to Accelerate Commercial Reactor Deployment](https://www.nuscalepower.com/press-releases/2026/nuscale-power-implements-everstars-gordian-ai-platform-to-accelerate-commercial-reactor-deployment) — 18 Nov 2026"
       ],
       "failingSince": null,
       "key": "recent_releases",
@@ -26,12 +26,12 @@
           "https://www.nuscalepower.com/press-releases/rss.xml#rss > channel > item:nth-of-type(2)",
           "https://www.nuscalepower.com/press-releases/rss.xml#rss > channel > item:nth-of-type(3)"
         ],
-        "contentHash": "sha256:7b22615a23dcd60efe7c06c61f35c5925fb388c74f8f1c98d128994c72522c55",
-        "extractedAt": "2026-12-09T22:06:50.652Z",
+        "contentHash": "sha256:41d79bba04a01b629d040230cb745f2e92235598e91bb21d3c7ae843ff167ce2",
+        "extractedAt": "2026-12-10T22:06:46.104Z",
         "rawText": [
+          "{\"date\":\"Thu, 10 Dec 2026 11:50:01 GMT\",\"link\":\"https://www.nuscalepower.com/press-releases/nuscale-power-comments-on-doice%C8%99ti-smr-project-status\",\"title\":\"NuScale Power Comments on Doicești SMR Project Status\"}",
           "{\"date\":\"Fri, 04 Dec 2026 11:50:01 GMT\",\"link\":\"https://www.nuscalepower.com/press-releases/2026/missouri-st-and-nuscale-power-to-collaborate-in-the-pursuit-of-advancing-nuclear-research-and-workforce-training\",\"title\":\"Missouri S&T and NuScale Power to Collaborate in the Pursuit of Advancing Nuclear Research and Workforce Training\"}",
-          "{\"date\":\"Wed, 18 Nov 2026 11:50:02 GMT\",\"link\":\"https://www.nuscalepower.com/press-releases/2026/nuscale-power-implements-everstars-gordian-ai-platform-to-accelerate-commercial-reactor-deployment\",\"title\":\"NuScale Power Implements Everstar’s Gordian AI Platform to Accelerate Commercial Reactor Deployment\"}",
-          "{\"date\":\"Thu, 05 Nov 2026 21:15:02 GMT\",\"link\":\"https://www.nuscalepower.com/press-releases/2026/nuscale-power-reports-third-quarter-2026-results\",\"title\":\"NuScale Power Reports Third Quarter 2026 Results\"}"
+          "{\"date\":\"Wed, 18 Nov 2026 11:50:02 GMT\",\"link\":\"https://www.nuscalepower.com/press-releases/2026/nuscale-power-implements-everstars-gordian-ai-platform-to-accelerate-commercial-reactor-deployment\",\"title\":\"NuScale Power Implements Everstar’s Gordian AI Platform to Accelerate Commercial Reactor Deployment\"}"
         ],
         "sourceUrl": "https://www.nuscalepower.com/press-releases/rss.xml"
       },
@@ -42,31 +42,31 @@
         "warnings": []
       },
       "value": [
+        "[NuScale Power Comments on Doicești SMR Project Status](https://www.nuscalepower.com/press-releases/nuscale-power-comments-on-doice%C8%99ti-smr-project-status) — 10 Dec 2026",
         "[Missouri S&T and NuScale Power to Collaborate in the Pursuit of Advancing Nuclear Research and Workforce Training](https://www.nuscalepower.com/press-releases/2026/missouri-st-and-nuscale-power-to-collaborate-in-the-pursuit-of-advancing-nuclear-research-and-workforce-training) — 04 Dec 2026",
-        "[NuScale Power Implements Everstar’s Gordian AI Platform to Accelerate Commercial Reactor Deployment](https://www.nuscalepower.com/press-releases/2026/nuscale-power-implements-everstars-gordian-ai-platform-to-accelerate-commercial-reactor-deployment) — 18 Nov 2026",
-        "[NuScale Power Reports Third Quarter 2026 Results](https://www.nuscalepower.com/press-releases/2026/nuscale-power-reports-third-quarter-2026-results) — 05 Nov 2026"
+        "[NuScale Power Implements Everstar’s Gordian AI Platform to Accelerate Commercial Reactor Deployment](https://www.nuscalepower.com/press-releases/2026/nuscale-power-implements-everstars-gordian-ai-platform-to-accelerate-commercial-reactor-deployment) — 18 Nov 2026"
       ]
     },
     {
       "delta": {
         "absolute": 0,
-        "changedAt": "2026-12-04T22:04:36.366Z",
+        "changedAt": "2026-12-10T22:06:46.105Z",
         "direction": "up",
         "kind": "scalar",
         "percent": 0,
-        "previousExtractedAt": "2026-12-03T22:06:25.655Z",
-        "previousValue": "2026-11-18T11:50:02.000Z"
+        "previousExtractedAt": "2026-12-09T22:06:50.654Z",
+        "previousValue": "2026-12-04T11:50:01.000Z"
       },
-      "displayValue": "04 Dec 2026",
+      "displayValue": "10 Dec 2026",
       "failingSince": null,
       "key": "latest_release_date",
       "label": "Latest Release Date",
       "presenter": "metric",
       "provenance": {
         "anchor": "https://www.nuscalepower.com/press-releases/rss.xml#rss > channel > item:nth-of-type(1) > pubDate",
-        "contentHash": "sha256:3920aa6f298d72a27c210843abfb6c4b9f405dc7e1ab1369f2a348d62fd827a2",
-        "extractedAt": "2026-12-09T22:06:50.654Z",
-        "rawText": "Fri, 04 Dec 2026 11:50:01 GMT",
+        "contentHash": "sha256:784d73c0c93cd7476fe7caadfd26b078ad13e49b60eb909430ea93c9f713ca21",
+        "extractedAt": "2026-12-10T22:06:46.105Z",
+        "rawText": "Thu, 10 Dec 2026 11:50:01 GMT",
         "sourceUrl": "https://www.nuscalepower.com/press-releases/rss.xml"
       },
       "status": "ok",
@@ -75,18 +75,18 @@
         "passed": true,
         "warnings": []
       },
-      "value": "2026-12-04T11:50:01.000Z"
+      "value": "2026-12-10T11:50:01.000Z"
     }
   ],
   "entityId": "nuscale-power",
   "label": "NuScale Power Corporation — Latest Press Releases",
   "run": {
-    "completedAt": "2026-12-09T22:06:50.655Z",
-    "durationMs": 283,
+    "completedAt": "2026-12-10T22:06:46.106Z",
+    "durationMs": 374,
     "httpStatus": 200,
     "renderer": "static",
-    "runId": "2026-12-09T22-06-45-798Z-d14ea8f",
-    "startedAt": "2026-12-09T22:06:50.372Z",
+    "runId": "2026-12-10T22-06-41-153Z-7f18b00",
+    "startedAt": "2026-12-10T22:06:45.732Z",
     "status": "ok"
   },
   "schemaVersion": 1,
