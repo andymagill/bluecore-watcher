@@ -18,7 +18,7 @@
       "provenance": {
         "anchor": "https://api.lever.co/v0/postings/bluecore-energy?mode=json#$.length",
         "contentHash": "sha256:19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7",
-        "extractedAt": "2026-12-14T22:05:51.678Z",
+        "extractedAt": "2026-12-15T22:06:41.626Z",
         "rawText": "9",
         "sourceUrl": "https://api.lever.co/v0/postings/bluecore-energy?mode=json"
       },
@@ -35,12 +35,12 @@
   "entityId": "bluecore-energy",
   "label": "BlueCore Energy — Open Roles",
   "run": {
-    "completedAt": "2026-12-14T22:05:51.680Z",
-    "durationMs": 707,
+    "completedAt": "2026-12-15T22:06:41.630Z",
+    "durationMs": 1363,
     "httpStatus": 200,
     "renderer": "static",
-    "runId": "2026-12-14T22-05-50-114Z-c5bb472",
-    "startedAt": "2026-12-14T22:05:50.973Z",
+    "runId": "2026-12-15T22-06-39-178Z-31a0539",
+    "startedAt": "2026-12-15T22:06:40.267Z",
     "status": "ok"
   },
   "schemaVersion": 1,

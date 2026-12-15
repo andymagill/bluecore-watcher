@@ -27,7 +27,7 @@
           "https://oklo.com/newsroom/rss.xml#rss > channel > item:nth-of-type(3)"
         ],
         "contentHash": "sha256:b9db1f25f93486d223e203b1a52a0641ff7ce08fc089ca82f9ddfba51ad4e901",
-        "extractedAt": "2026-12-14T22:05:54.663Z",
+        "extractedAt": "2026-12-15T22:06:44.098Z",
         "rawText": [
           "{\"date\":\"Mon, 07 Dec 2026 12:30:00 GMT\",\"link\":\"https://oklo.com/newsroom/oklo-signs-first-major-isotope-supply-contracts-with-zeno-power-to-fuel-space-nuclear-batteries\",\"title\":\"Oklo Signs First Major Isotope Supply Contracts with Zeno Power to Fuel Space Nuclear Batteries\"}",
           "{\"date\":\"Fri, 04 Dec 2026 21:00:00 GMT\",\"link\":\"https://oklo.com/newsroom/oklo-deep-isolation-occlusion-and-zeeco-showcase-novel-spent-fuel-disposal-approach-in-oklahoma\",\"title\":\"Oklo, Deep Isolation, Occlusion, and Zeeco Showcase Novel Spent Fuel Disposal Approach in Oklahoma Cold Pilot\"}",
@@ -65,7 +65,7 @@
       "provenance": {
         "anchor": "https://oklo.com/newsroom/rss.xml#rss > channel > item:nth-of-type(1) > pubDate",
         "contentHash": "sha256:cf22b302ec1d48efea7655e6dbe4754c8e91ae4c9094254cfce05567fa340601",
-        "extractedAt": "2026-12-14T22:05:54.665Z",
+        "extractedAt": "2026-12-15T22:06:44.100Z",
         "rawText": "Mon, 07 Dec 2026 12:30:00 GMT",
         "sourceUrl": "https://oklo.com/newsroom/rss.xml"
       },
@@ -81,12 +81,12 @@
   "entityId": "oklo-inc",
   "label": "Oklo Inc. — Latest Press Releases",
   "run": {
-    "completedAt": "2026-12-14T22:05:54.667Z",
-    "durationMs": 439,
+    "completedAt": "2026-12-15T22:06:44.102Z",
+    "durationMs": 451,
     "httpStatus": 200,
     "renderer": "static",
-    "runId": "2026-12-14T22-05-50-114Z-c5bb472",
-    "startedAt": "2026-12-14T22:05:54.228Z",
+    "runId": "2026-12-15T22-06-39-178Z-31a0539",
+    "startedAt": "2026-12-15T22:06:43.651Z",
     "status": "ok"
   },
   "schemaVersion": 1,
