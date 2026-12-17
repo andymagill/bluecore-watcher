@@ -18,7 +18,7 @@
       "provenance": {
         "anchor": "https://api.eia.gov/v2/electricity/retail-sales/data/?frequency=monthly&data%5B0%5D=price&facets%5Bstateid%5D%5B%5D=CA&facets%5Bsectorid%5D%5B%5D=IND&sort%5B0%5D%5Bcolumn%5D=period&sort%5B0%5D%5Bdirection%5D=desc&length=1#$.response.data[0].price",
         "contentHash": "sha256:3a8efbdda83d3b6ad7b01e713622d94d95c9f0f3ab65b5fd9e9606f1c59be527",
-        "extractedAt": "2026-12-16T22:06:18.455Z",
+        "extractedAt": "2026-12-17T22:04:37.799Z",
         "rawText": "24.17",
         "sourceUrl": "https://api.eia.gov/v2/electricity/retail-sales/data/?frequency=monthly&data%5B0%5D=price&facets%5Bstateid%5D%5B%5D=CA&facets%5Bsectorid%5D%5B%5D=IND&sort%5B0%5D%5Bcolumn%5D=period&sort%5B0%5D%5Bdirection%5D=desc&length=1"
       },
@@ -49,7 +49,7 @@
       "provenance": {
         "anchor": "https://api.eia.gov/v2/electricity/retail-sales/data/?frequency=monthly&data%5B0%5D=price&facets%5Bstateid%5D%5B%5D=CA&facets%5Bsectorid%5D%5B%5D=IND&sort%5B0%5D%5Bcolumn%5D=period&sort%5B0%5D%5Bdirection%5D=desc&length=1#$.response.data[0].period",
         "contentHash": "sha256:3cd7a29c430069c9bc94f0db3659592d73ed664c7f38d2b0fd9038db674f6c01",
-        "extractedAt": "2026-12-16T22:06:18.456Z",
+        "extractedAt": "2026-12-17T22:04:37.799Z",
         "rawText": "2026-09",
         "sourceUrl": "https://api.eia.gov/v2/electricity/retail-sales/data/?frequency=monthly&data%5B0%5D=price&facets%5Bstateid%5D%5B%5D=CA&facets%5Bsectorid%5D%5B%5D=IND&sort%5B0%5D%5Bcolumn%5D=period&sort%5B0%5D%5Bdirection%5D=desc&length=1"
       },
@@ -65,12 +65,12 @@
   "entityId": "bluecore-energy",
   "label": "EIA — CA Industrial Retail Electricity Price",
   "run": {
-    "completedAt": "2026-12-16T22:06:18.456Z",
-    "durationMs": 31309,
+    "completedAt": "2026-12-17T22:04:37.800Z",
+    "durationMs": 840,
     "httpStatus": 200,
     "renderer": "static",
-    "runId": "2026-12-16T22-05-39-324Z-e3865f6",
-    "startedAt": "2026-12-16T22:05:47.147Z",
+    "runId": "2026-12-17T22-04-29-411Z-1a1c6c1",
+    "startedAt": "2026-12-17T22:04:36.960Z",
     "status": "ok"
   },
   "schemaVersion": 1,
