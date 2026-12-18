@@ -1,13 +1,40 @@
 {
-  "entries": [],
-  "generatedAt": "2026-12-17T22:04:41.525Z",
-  "runId": "2026-12-17T22-04-29-411Z-1a1c6c1",
+  "entries": [
+    {
+      "consecutiveFailures": 1,
+      "errorClass": "BLOCKED",
+      "extractorKey": "recent_releases",
+      "failingSelector": null,
+      "firstSeenAt": "2026-12-18T22:04:54.897Z",
+      "httpStatus": 403,
+      "message": "HTTP 403 for https://www.nuscalepower.com/press-releases/rss.xml",
+      "servingCachedFrom": "2026-12-17T22:04:33.834Z",
+      "stack": null,
+      "status": "failed",
+      "targetId": "nuscale-press-releases"
+    },
+    {
+      "consecutiveFailures": 1,
+      "errorClass": "BLOCKED",
+      "extractorKey": "latest_release_date",
+      "failingSelector": null,
+      "firstSeenAt": "2026-12-18T22:04:54.897Z",
+      "httpStatus": 403,
+      "message": "HTTP 403 for https://www.nuscalepower.com/press-releases/rss.xml",
+      "servingCachedFrom": "2026-12-17T22:04:33.836Z",
+      "stack": null,
+      "status": "failed",
+      "targetId": "nuscale-press-releases"
+    }
+  ],
+  "generatedAt": "2026-12-18T22:04:54.897Z",
+  "runId": "2026-12-18T22-04-34-702Z-07aee0d",
   "schemaVersion": 1,
   "summary": {
     "degraded": 0,
-    "failed": 0,
-    "ok": 13,
-    "oldestDataAgeHours": 0,
+    "failed": 2,
+    "ok": 12,
+    "oldestDataAgeHours": 0.01,
     "targets": 13,
     "targetsPastCeiling": 0
   }

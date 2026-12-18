@@ -81,13 +81,13 @@
   "entityId": "nuscale-power",
   "label": "NuScale Power Corporation — Latest Press Releases",
   "run": {
-    "completedAt": "2026-12-17T22:04:33.836Z",
-    "durationMs": 157,
-    "httpStatus": 200,
+    "completedAt": "2026-12-18T22:04:50.617Z",
+    "durationMs": 75,
+    "httpStatus": 403,
     "renderer": "static",
-    "runId": "2026-12-17T22-04-29-411Z-1a1c6c1",
-    "startedAt": "2026-12-17T22:04:33.679Z",
-    "status": "ok"
+    "runId": "2026-12-18T22-04-34-702Z-07aee0d",
+    "startedAt": "2026-12-18T22:04:50.542Z",
+    "status": "failed_cached"
   },
   "schemaVersion": 1,
   "sectionId": "competitive",

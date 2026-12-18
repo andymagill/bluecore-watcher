@@ -1,5 +1,5 @@
 {
-  "commit": "3f7a455",
+  "commit": "d0cd52f",
   "displayName": "Bluecore Watcher",
   "entities": [
     {
@@ -19,14 +19,14 @@
     }
   ],
   "environmentId": "bluecore",
-  "generatedAt": "2026-12-17T22:04:41.525Z",
+  "generatedAt": "2026-12-18T22:04:54.897Z",
   "health": {
     "degraded": 0,
-    "failed": 0,
-    "ok": 13,
-    "overall": "ok"
+    "failed": 1,
+    "ok": 12,
+    "overall": "failed"
   },
-  "runId": "2026-12-17T22-04-29-411Z-1a1c6c1",
+  "runId": "2026-12-18T22-04-34-702Z-07aee0d",
   "schemaVersion": 1,
   "sections": [
     {
@@ -56,7 +56,7 @@
       "id": "bluecore-sec-filings",
       "label": "BlueCore Energy — Latest SEC Filing",
       "lastRunStatus": "ok",
-      "lastSuccessAt": "2026-12-17T22:04:29.807Z",
+      "lastSuccessAt": "2026-12-18T22:04:35.121Z",
       "path": "sections/company/bluecore-sec-filings.json",
       "sectionId": "company",
       "ttlHours": 48
@@ -66,7 +66,7 @@
       "id": "bluecore-newsroom",
       "label": "BlueCore Energy — Latest News",
       "lastRunStatus": "ok",
-      "lastSuccessAt": "2026-12-17T22:04:29.944Z",
+      "lastSuccessAt": "2026-12-18T22:04:35.265Z",
       "path": "sections/company/bluecore-newsroom.json",
       "sectionId": "company",
       "ttlHours": 168
@@ -76,7 +76,7 @@
       "id": "bluecore-careers",
       "label": "BlueCore Energy — Open Roles",
       "lastRunStatus": "ok",
-      "lastSuccessAt": "2026-12-17T22:04:30.978Z",
+      "lastSuccessAt": "2026-12-18T22:04:48.363Z",
       "path": "sections/company/bluecore-careers.json",
       "sectionId": "company",
       "ttlHours": 168
@@ -86,7 +86,7 @@
       "id": "oklo-sec-filings",
       "label": "Oklo Inc. — Latest SEC Filing",
       "lastRunStatus": "ok",
-      "lastSuccessAt": "2026-12-17T22:04:31.487Z",
+      "lastSuccessAt": "2026-12-18T22:04:48.404Z",
       "path": "sections/competitive/oklo-sec-filings.json",
       "sectionId": "competitive",
       "ttlHours": 48
@@ -96,7 +96,7 @@
       "id": "nuscale-sec-filings",
       "label": "NuScale Power — Latest SEC Filing",
       "lastRunStatus": "ok",
-      "lastSuccessAt": "2026-12-17T22:04:33.487Z",
+      "lastSuccessAt": "2026-12-18T22:04:50.383Z",
       "path": "sections/competitive/nuscale-sec-filings.json",
       "sectionId": "competitive",
       "ttlHours": 48
@@ -106,7 +106,7 @@
       "id": "oklo-press-releases",
       "label": "Oklo Inc. — Latest Press Releases",
       "lastRunStatus": "ok",
-      "lastSuccessAt": "2026-12-17T22:04:33.679Z",
+      "lastSuccessAt": "2026-12-18T22:04:50.541Z",
       "path": "sections/competitive/oklo-press-releases.json",
       "sectionId": "competitive",
       "ttlHours": 168
@@ -115,8 +115,8 @@
       "entityId": "nuscale-power",
       "id": "nuscale-press-releases",
       "label": "NuScale Power Corporation — Latest Press Releases",
-      "lastRunStatus": "ok",
-      "lastSuccessAt": "2026-12-17T22:04:33.836Z",
+      "lastRunStatus": "failed_cached",
+      "lastSuccessAt": null,
       "path": "sections/competitive/nuscale-press-releases.json",
       "sectionId": "competitive",
       "ttlHours": 168
@@ -126,7 +126,7 @@
       "id": "fr-smr-mentions",
       "label": "Federal Register — SMR Mentions (All Agencies)",
       "lastRunStatus": "ok",
-      "lastSuccessAt": "2026-12-17T22:04:33.950Z",
+      "lastSuccessAt": "2026-12-18T22:04:50.680Z",
       "path": "sections/competitive/fr-smr-mentions.json",
       "sectionId": "competitive",
       "ttlHours": 168
@@ -136,7 +136,7 @@
       "id": "fr-nrc-smr",
       "label": "Federal Register — NRC SMR Documents",
       "lastRunStatus": "ok",
-      "lastSuccessAt": "2026-12-17T22:04:34.876Z",
+      "lastSuccessAt": "2026-12-18T22:04:51.664Z",
       "path": "sections/regulatory/fr-nrc-smr.json",
       "sectionId": "regulatory",
       "ttlHours": 168
@@ -146,7 +146,7 @@
       "id": "fr-doe-nuclear",
       "label": "Federal Register — DOE Advanced Nuclear Documents",
       "lastRunStatus": "ok",
-      "lastSuccessAt": "2026-12-17T22:04:35.887Z",
+      "lastSuccessAt": "2026-12-18T22:04:52.646Z",
       "path": "sections/regulatory/fr-doe-nuclear.json",
       "sectionId": "regulatory",
       "ttlHours": 168
@@ -156,7 +156,7 @@
       "id": "fr-maritime-reactor",
       "label": "Federal Register — Maritime/Coast Guard Reactor Documents",
       "lastRunStatus": "ok",
-      "lastSuccessAt": "2026-12-17T22:04:36.960Z",
+      "lastSuccessAt": "2026-12-18T22:04:53.675Z",
       "path": "sections/regulatory/fr-maritime-reactor.json",
       "sectionId": "regulatory",
       "ttlHours": 168
@@ -166,7 +166,7 @@
       "id": "eia-ca-industrial-price",
       "label": "EIA — CA Industrial Retail Electricity Price",
       "lastRunStatus": "ok",
-      "lastSuccessAt": "2026-12-17T22:04:37.800Z",
+      "lastSuccessAt": "2026-12-18T22:04:54.421Z",
       "path": "sections/market/eia-ca-industrial-price.json",
       "sectionId": "market",
       "ttlHours": 1440
@@ -176,7 +176,7 @@
       "id": "usaspending-advanced-reactor-awards",
       "label": "USAspending — Advanced Reactor Contract Awards",
       "lastRunStatus": "ok",
-      "lastSuccessAt": "2026-12-17T22:04:41.524Z",
+      "lastSuccessAt": "2026-12-18T22:04:54.897Z",
       "path": "sections/market/usaspending-advanced-reactor-awards.json",
       "sectionId": "market",
       "ttlHours": 168

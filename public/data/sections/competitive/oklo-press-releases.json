@@ -27,7 +27,7 @@
           "https://oklo.com/newsroom/rss.xml#rss > channel > item:nth-of-type(3)"
         ],
         "contentHash": "sha256:2ed6574698cd936a1b0c9c0b68cae3195079124b88c19df51445003e68c91b6b",
-        "extractedAt": "2026-12-17T22:04:33.675Z",
+        "extractedAt": "2026-12-18T22:04:50.539Z",
         "rawText": [
           "{\"date\":\"Thu, 17 Dec 2026 12:30:00 GMT\",\"link\":\"https://oklo.com/newsroom/oklo-lightbridge-expand-collaboration-to-explore-nuclear-fuel-supply-and-recycling-opportunities\",\"title\":\"Oklo, Lightbridge Expand Collaboration to Explore Nuclear Fuel Supply and Recycling Opportunities\"}",
           "{\"date\":\"Mon, 07 Dec 2026 12:30:00 GMT\",\"link\":\"https://oklo.com/newsroom/oklo-signs-first-major-isotope-supply-contracts-with-zeno-power-to-fuel-space-nuclear-batteries\",\"title\":\"Oklo Signs First Major Isotope Supply Contracts with Zeno Power to Fuel Space Nuclear Batteries\"}",
@@ -65,7 +65,7 @@
       "provenance": {
         "anchor": "https://oklo.com/newsroom/rss.xml#rss > channel > item:nth-of-type(1) > pubDate",
         "contentHash": "sha256:ca5a4bba0b978e3f11839cda903c4cbeba22ed2f971596bf31a717a9fc50b52b",
-        "extractedAt": "2026-12-17T22:04:33.677Z",
+        "extractedAt": "2026-12-18T22:04:50.540Z",
         "rawText": "Thu, 17 Dec 2026 12:30:00 GMT",
         "sourceUrl": "https://oklo.com/newsroom/rss.xml"
       },
@@ -81,12 +81,12 @@
   "entityId": "oklo-inc",
   "label": "Oklo Inc. — Latest Press Releases",
   "run": {
-    "completedAt": "2026-12-17T22:04:33.679Z",
-    "durationMs": 192,
+    "completedAt": "2026-12-18T22:04:50.541Z",
+    "durationMs": 158,
     "httpStatus": 200,
     "renderer": "static",
-    "runId": "2026-12-17T22-04-29-411Z-1a1c6c1",
-    "startedAt": "2026-12-17T22:04:33.487Z",
+    "runId": "2026-12-18T22-04-34-702Z-07aee0d",
+    "startedAt": "2026-12-18T22:04:50.383Z",
     "status": "ok"
   },
   "schemaVersion": 1,
