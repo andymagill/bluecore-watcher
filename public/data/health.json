@@ -2,39 +2,26 @@
   "entries": [
     {
       "consecutiveFailures": 1,
-      "errorClass": "BLOCKED",
-      "extractorKey": "recent_releases",
-      "failingSelector": null,
-      "firstSeenAt": "2026-12-18T22:04:54.897Z",
-      "httpStatus": 403,
-      "message": "HTTP 403 for https://www.nuscalepower.com/press-releases/rss.xml",
-      "servingCachedFrom": "2026-12-17T22:04:33.834Z",
+      "errorClass": "ASSERTION_FAILED",
+      "extractorKey": "latest_document_date",
+      "failingSelector": "$.results[0].publication_date",
+      "firstSeenAt": "2026-12-19T22:05:30.617Z",
+      "httpStatus": 200,
+      "message": "maxFutureDays: 2026-12-21T00:00:00.000Z is more than 1 day(s) past now (2026-12-19T22:05:26.580Z)",
+      "servingCachedFrom": "2026-12-18T22:04:52.646Z",
       "stack": null,
       "status": "failed",
-      "targetId": "nuscale-press-releases"
-    },
-    {
-      "consecutiveFailures": 1,
-      "errorClass": "BLOCKED",
-      "extractorKey": "latest_release_date",
-      "failingSelector": null,
-      "firstSeenAt": "2026-12-18T22:04:54.897Z",
-      "httpStatus": 403,
-      "message": "HTTP 403 for https://www.nuscalepower.com/press-releases/rss.xml",
-      "servingCachedFrom": "2026-12-17T22:04:33.836Z",
-      "stack": null,
-      "status": "failed",
-      "targetId": "nuscale-press-releases"
+      "targetId": "fr-doe-nuclear"
     }
   ],
-  "generatedAt": "2026-12-18T22:04:54.897Z",
-  "runId": "2026-12-18T22-04-34-702Z-07aee0d",
+  "generatedAt": "2026-12-19T22:05:30.617Z",
+  "runId": "2026-12-19T22-05-19-721Z-f982632",
   "schemaVersion": 1,
   "summary": {
     "degraded": 0,
-    "failed": 2,
+    "failed": 1,
     "ok": 12,
-    "oldestDataAgeHours": 0.01,
+    "oldestDataAgeHours": 0,
     "targets": 13,
     "targetsPastCeiling": 0
   }
