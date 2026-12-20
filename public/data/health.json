@@ -1,26 +1,12 @@
 {
-  "entries": [
-    {
-      "consecutiveFailures": 1,
-      "errorClass": "ASSERTION_FAILED",
-      "extractorKey": "latest_document_date",
-      "failingSelector": "$.results[0].publication_date",
-      "firstSeenAt": "2026-12-19T22:05:30.617Z",
-      "httpStatus": 200,
-      "message": "maxFutureDays: 2026-12-21T00:00:00.000Z is more than 1 day(s) past now (2026-12-19T22:05:26.580Z)",
-      "servingCachedFrom": "2026-12-18T22:04:52.646Z",
-      "stack": null,
-      "status": "failed",
-      "targetId": "fr-doe-nuclear"
-    }
-  ],
-  "generatedAt": "2026-12-19T22:05:30.617Z",
-  "runId": "2026-12-19T22-05-19-721Z-f982632",
+  "entries": [],
+  "generatedAt": "2026-12-20T22:07:36.509Z",
+  "runId": "2026-12-20T22-07-27-666Z-3f42618",
   "schemaVersion": 1,
   "summary": {
     "degraded": 0,
-    "failed": 1,
-    "ok": 12,
+    "failed": 0,
+    "ok": 13,
     "oldestDataAgeHours": 0,
     "targets": 13,
     "targetsPastCeiling": 0
