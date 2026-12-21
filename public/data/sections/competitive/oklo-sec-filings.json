@@ -3,23 +3,23 @@
     {
       "delta": {
         "absolute": 0,
-        "changedAt": "2026-12-18T22:04:48.401Z",
+        "changedAt": "2026-12-21T22:05:29.483Z",
         "direction": "up",
         "kind": "scalar",
         "percent": 0,
-        "previousExtractedAt": "2026-12-17T22:04:31.483Z",
-        "previousValue": "4"
+        "previousExtractedAt": "2026-12-20T22:07:29.775Z",
+        "previousValue": "144"
       },
-      "displayValue": "144",
+      "displayValue": "4",
       "failingSince": null,
       "key": "latest_filing_form",
       "label": "Latest Filing Type",
       "presenter": "markdown",
       "provenance": {
         "anchor": "https://data.sec.gov/submissions/CIK0001849056.json#$.filings.recent.form[0]",
-        "contentHash": "sha256:5ec1a0c99d428601ce42b407ae9c675e0836a8ba591c8ca6e2a2cf5563d97ff0",
-        "extractedAt": "2026-12-20T22:07:29.775Z",
-        "rawText": "144",
+        "contentHash": "sha256:4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a",
+        "extractedAt": "2026-12-21T22:05:29.483Z",
+        "rawText": "4",
         "sourceUrl": "https://data.sec.gov/submissions/CIK0001849056.json"
       },
       "status": "ok",
@@ -28,28 +28,28 @@
         "passed": true,
         "warnings": []
       },
-      "value": "144"
+      "value": "4"
     },
     {
       "delta": {
         "absolute": 0,
-        "changedAt": "2026-12-18T22:04:48.401Z",
+        "changedAt": "2026-12-21T22:05:29.484Z",
         "direction": "up",
         "kind": "scalar",
         "percent": 0,
-        "previousExtractedAt": "2026-12-17T22:04:31.483Z",
-        "previousValue": "2026-12-15T00:00:00.000Z"
+        "previousExtractedAt": "2026-12-20T22:07:29.775Z",
+        "previousValue": "2026-12-18T00:00:00.000Z"
       },
-      "displayValue": "18 Dec 2026",
+      "displayValue": "21 Dec 2026",
       "failingSince": null,
       "key": "latest_filing_date",
       "label": "Latest Filing Date",
       "presenter": "metric",
       "provenance": {
         "anchor": "https://data.sec.gov/submissions/CIK0001849056.json#$.filings.recent.filingDate[0]",
-        "contentHash": "sha256:952a36392a498b426923405e19fb1fadf321dc0e7b9c36b3b26ddc13d4866a5d",
-        "extractedAt": "2026-12-20T22:07:29.775Z",
-        "rawText": "2026-12-18",
+        "contentHash": "sha256:cee6bc9e5aa64c5bf259e238f0a9805e3fdef5f21e15f1b884bea3a75f8d29bd",
+        "extractedAt": "2026-12-21T22:05:29.484Z",
+        "rawText": "2026-12-21",
         "sourceUrl": "https://data.sec.gov/submissions/CIK0001849056.json"
       },
       "status": "ok",
@@ -58,7 +58,7 @@
         "passed": true,
         "warnings": []
       },
-      "value": "2026-12-18T00:00:00.000Z"
+      "value": "2026-12-21T00:00:00.000Z"
     },
     {
       "delta": {
@@ -78,7 +78,7 @@
       "provenance": {
         "anchor": "https://data.sec.gov/submissions/CIK0001849056.json#index@4:$.filings.recent.form[?(@ === \"8-K\")]~ items:$.filings.recent.items[4] date:$.filings.recent.filingDate[4] acc:$.filings.recent.accessionNumber[4] doc:$.filings.recent.primaryDocument[4]",
         "contentHash": "sha256:c793106fea4b427970b45ca544926af54ec781c37ae0673a6553ff7cd6bcfa1a",
-        "extractedAt": "2026-12-20T22:07:29.775Z",
+        "extractedAt": "2026-12-21T22:05:29.484Z",
         "rawText": "{\"acc\":\"0001849056-26-000055\",\"date\":\"2026-11-17\",\"doc\":\"oklo-20261111.htm\",\"items\":\"1.01,9.01\"}",
         "sourceUrl": "https://data.sec.gov/submissions/CIK0001849056.json"
       },
@@ -94,12 +94,12 @@
   "entityId": "oklo-inc",
   "label": "Oklo Inc. — Latest SEC Filing",
   "run": {
-    "completedAt": "2026-12-20T22:07:29.778Z",
-    "durationMs": 236,
+    "completedAt": "2026-12-21T22:05:29.487Z",
+    "durationMs": 212,
     "httpStatus": 200,
     "renderer": "static",
-    "runId": "2026-12-20T22-07-27-666Z-3f42618",
-    "startedAt": "2026-12-20T22:07:29.542Z",
+    "runId": "2026-12-21T22-05-26-301Z-9fdf613",
+    "startedAt": "2026-12-21T22:05:29.275Z",
     "status": "ok"
   },
   "schemaVersion": 1,

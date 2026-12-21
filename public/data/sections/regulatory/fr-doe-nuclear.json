@@ -18,7 +18,7 @@
       "provenance": {
         "anchor": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bagencies%5D%5B%5D=energy-department&conditions%5Bterm%5D=%22advanced+nuclear%22&per_page=1&order=newest#$.count",
         "contentHash": "sha256:41cfc0d1f2d127b04555b7246d84019b4d27710a3f3aff6e7764375b1e06e05d",
-        "extractedAt": "2026-12-20T22:07:34.575Z",
+        "extractedAt": "2026-12-21T22:05:34.092Z",
         "rawText": "52",
         "sourceUrl": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bagencies%5D%5B%5D=energy-department&conditions%5Bterm%5D=%22advanced+nuclear%22&per_page=1&order=newest"
       },
@@ -49,7 +49,7 @@
       "provenance": {
         "anchor": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bagencies%5D%5B%5D=energy-department&conditions%5Bterm%5D=%22advanced+nuclear%22&per_page=1&order=newest#title:$.results[0].title url:$.results[0].html_url",
         "contentHash": "sha256:028dafdb3f8c12247d33f6eef7bcf7545d626a1ed2485adc5d412d30c0e54036",
-        "extractedAt": "2026-12-20T22:07:34.576Z",
+        "extractedAt": "2026-12-21T22:05:34.092Z",
         "rawText": "{\"title\":\"Revisions to Occupational Radiation Protection Requirements To Support Reform of Nuclear Reactor Testing\",\"url\":\"https://www.federalregister.gov/documents/2026/12/21/2026-25906/revisions-to-occupational-radiation-protection-requirements-to-support-reform-of-nuclear-reactor\"}",
         "sourceUrl": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bagencies%5D%5B%5D=energy-department&conditions%5Bterm%5D=%22advanced+nuclear%22&per_page=1&order=newest"
       },
@@ -79,7 +79,7 @@
       "provenance": {
         "anchor": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bagencies%5D%5B%5D=energy-department&conditions%5Bterm%5D=%22advanced+nuclear%22&per_page=1&order=newest#$.results[0].type",
         "contentHash": "sha256:aa1561677b1da0f7c6e2ef2ea3098f67e637ce020e39d464c23333bf56d6cf3a",
-        "extractedAt": "2026-12-20T22:07:34.576Z",
+        "extractedAt": "2026-12-21T22:05:34.092Z",
         "rawText": "Proposed Rule",
         "sourceUrl": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bagencies%5D%5B%5D=energy-department&conditions%5Bterm%5D=%22advanced+nuclear%22&per_page=1&order=newest"
       },
@@ -109,7 +109,7 @@
       "provenance": {
         "anchor": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bagencies%5D%5B%5D=energy-department&conditions%5Bterm%5D=%22advanced+nuclear%22&per_page=1&order=newest#$.results[0].publication_date",
         "contentHash": "sha256:cee6bc9e5aa64c5bf259e238f0a9805e3fdef5f21e15f1b884bea3a75f8d29bd",
-        "extractedAt": "2026-12-20T22:07:34.576Z",
+        "extractedAt": "2026-12-21T22:05:34.092Z",
         "rawText": "2026-12-21",
         "sourceUrl": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bagencies%5D%5B%5D=energy-department&conditions%5Bterm%5D=%22advanced+nuclear%22&per_page=1&order=newest"
       },
@@ -125,12 +125,12 @@
   "entityId": "bluecore-energy",
   "label": "Federal Register — DOE Advanced Nuclear Documents",
   "run": {
-    "completedAt": "2026-12-20T22:07:34.576Z",
-    "durationMs": 1009,
+    "completedAt": "2026-12-21T22:05:34.092Z",
+    "durationMs": 998,
     "httpStatus": 200,
     "renderer": "static",
-    "runId": "2026-12-20T22-07-27-666Z-3f42618",
-    "startedAt": "2026-12-20T22:07:33.567Z",
+    "runId": "2026-12-21T22-05-26-301Z-9fdf613",
+    "startedAt": "2026-12-21T22:05:33.094Z",
     "status": "ok"
   },
   "schemaVersion": 1,
