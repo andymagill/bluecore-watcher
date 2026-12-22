@@ -27,7 +27,7 @@
           "https://www.nuscalepower.com/press-releases/rss.xml#rss > channel > item:nth-of-type(3)"
         ],
         "contentHash": "sha256:41d79bba04a01b629d040230cb745f2e92235598e91bb21d3c7ae843ff167ce2",
-        "extractedAt": "2026-12-21T22:05:31.987Z",
+        "extractedAt": "2026-12-22T22:05:17.277Z",
         "rawText": [
           "{\"date\":\"Thu, 10 Dec 2026 11:50:01 GMT\",\"link\":\"https://www.nuscalepower.com/press-releases/nuscale-power-comments-on-doice%C8%99ti-smr-project-status\",\"title\":\"NuScale Power Comments on Doicești SMR Project Status\"}",
           "{\"date\":\"Fri, 04 Dec 2026 11:50:01 GMT\",\"link\":\"https://www.nuscalepower.com/press-releases/2026/missouri-st-and-nuscale-power-to-collaborate-in-the-pursuit-of-advancing-nuclear-research-and-workforce-training\",\"title\":\"Missouri S&T and NuScale Power to Collaborate in the Pursuit of Advancing Nuclear Research and Workforce Training\"}",
@@ -65,7 +65,7 @@
       "provenance": {
         "anchor": "https://www.nuscalepower.com/press-releases/rss.xml#rss > channel > item:nth-of-type(1) > pubDate",
         "contentHash": "sha256:784d73c0c93cd7476fe7caadfd26b078ad13e49b60eb909430ea93c9f713ca21",
-        "extractedAt": "2026-12-21T22:05:31.988Z",
+        "extractedAt": "2026-12-22T22:05:17.279Z",
         "rawText": "Thu, 10 Dec 2026 11:50:01 GMT",
         "sourceUrl": "https://www.nuscalepower.com/press-releases/rss.xml"
       },
@@ -81,12 +81,12 @@
   "entityId": "nuscale-power",
   "label": "NuScale Power Corporation — Latest Press Releases",
   "run": {
-    "completedAt": "2026-12-21T22:05:31.989Z",
-    "durationMs": 241,
+    "completedAt": "2026-12-22T22:05:17.279Z",
+    "durationMs": 133,
     "httpStatus": 200,
     "renderer": "static",
-    "runId": "2026-12-21T22-05-26-301Z-9fdf613",
-    "startedAt": "2026-12-21T22:05:31.748Z",
+    "runId": "2026-12-22T22-05-12-079Z-c4ef978",
+    "startedAt": "2026-12-22T22:05:17.146Z",
     "status": "ok"
   },
   "schemaVersion": 1,

@@ -2,24 +2,24 @@
   "blocks": [
     {
       "delta": {
-        "absolute": 0.05000000000000071,
-        "changedAt": "2026-11-24T22:05:28.666Z",
-        "direction": "up",
+        "absolute": -1.5200000000000031,
+        "changedAt": "2026-12-22T22:05:21.456Z",
+        "direction": "down",
         "kind": "scalar",
-        "percent": 0.20729684908789678,
-        "previousExtractedAt": "2026-11-23T22:05:17.155Z",
-        "previousValue": 24.12
+        "percent": -6.2887877534133345,
+        "previousExtractedAt": "2026-12-21T22:05:35.801Z",
+        "previousValue": 24.17
       },
-      "displayValue": "24.17 ¢/kWh",
+      "displayValue": "22.65 ¢/kWh",
       "failingSince": null,
       "key": "retail_price_industrial",
       "label": "CA Industrial Retail Price",
       "presenter": "metric",
       "provenance": {
         "anchor": "https://api.eia.gov/v2/electricity/retail-sales/data/?frequency=monthly&data%5B0%5D=price&facets%5Bstateid%5D%5B%5D=CA&facets%5Bsectorid%5D%5B%5D=IND&sort%5B0%5D%5Bcolumn%5D=period&sort%5B0%5D%5Bdirection%5D=desc&length=1#$.response.data[0].price",
-        "contentHash": "sha256:3a8efbdda83d3b6ad7b01e713622d94d95c9f0f3ab65b5fd9e9606f1c59be527",
-        "extractedAt": "2026-12-21T22:05:35.801Z",
-        "rawText": "24.17",
+        "contentHash": "sha256:557f29efde04dcb976c38ebc4b37663d623d99729429ed759187b50f462e8eed",
+        "extractedAt": "2026-12-22T22:05:21.456Z",
+        "rawText": "22.65",
         "sourceUrl": "https://api.eia.gov/v2/electricity/retail-sales/data/?frequency=monthly&data%5B0%5D=price&facets%5Bstateid%5D%5B%5D=CA&facets%5Bsectorid%5D%5B%5D=IND&sort%5B0%5D%5Bcolumn%5D=period&sort%5B0%5D%5Bdirection%5D=desc&length=1"
       },
       "status": "ok",
@@ -29,28 +29,28 @@
         "passed": true,
         "warnings": []
       },
-      "value": 24.17
+      "value": 22.65
     },
     {
       "delta": {
         "absolute": 0,
-        "changedAt": "2026-11-24T22:05:28.666Z",
+        "changedAt": "2026-12-22T22:05:21.456Z",
         "direction": "up",
         "kind": "scalar",
         "percent": 0,
-        "previousExtractedAt": "2026-11-23T22:05:17.156Z",
-        "previousValue": "2026-08"
+        "previousExtractedAt": "2026-12-21T22:05:35.801Z",
+        "previousValue": "2026-09"
       },
-      "displayValue": "2026-09",
+      "displayValue": "2026-10",
       "failingSince": null,
       "key": "price_period",
       "label": "Price Period",
       "presenter": "markdown",
       "provenance": {
         "anchor": "https://api.eia.gov/v2/electricity/retail-sales/data/?frequency=monthly&data%5B0%5D=price&facets%5Bstateid%5D%5B%5D=CA&facets%5Bsectorid%5D%5B%5D=IND&sort%5B0%5D%5Bcolumn%5D=period&sort%5B0%5D%5Bdirection%5D=desc&length=1#$.response.data[0].period",
-        "contentHash": "sha256:3cd7a29c430069c9bc94f0db3659592d73ed664c7f38d2b0fd9038db674f6c01",
-        "extractedAt": "2026-12-21T22:05:35.801Z",
-        "rawText": "2026-09",
+        "contentHash": "sha256:b61370e4075604a892de71e93d48b5550b020ec626d60259f8f70b3bff29535f",
+        "extractedAt": "2026-12-22T22:05:21.456Z",
+        "rawText": "2026-10",
         "sourceUrl": "https://api.eia.gov/v2/electricity/retail-sales/data/?frequency=monthly&data%5B0%5D=price&facets%5Bstateid%5D%5B%5D=CA&facets%5Bsectorid%5D%5B%5D=IND&sort%5B0%5D%5Bcolumn%5D=period&sort%5B0%5D%5Bdirection%5D=desc&length=1"
       },
       "status": "ok",
@@ -59,18 +59,18 @@
         "passed": true,
         "warnings": []
       },
-      "value": "2026-09"
+      "value": "2026-10"
     }
   ],
   "entityId": "bluecore-energy",
   "label": "EIA — CA Industrial Retail Electricity Price",
   "run": {
-    "completedAt": "2026-12-21T22:05:35.801Z",
-    "durationMs": 590,
+    "completedAt": "2026-12-22T22:05:21.456Z",
+    "durationMs": 1125,
     "httpStatus": 200,
     "renderer": "static",
-    "runId": "2026-12-21T22-05-26-301Z-9fdf613",
-    "startedAt": "2026-12-21T22:05:35.211Z",
+    "runId": "2026-12-22T22-05-12-079Z-c4ef978",
+    "startedAt": "2026-12-22T22:05:20.331Z",
     "status": "ok"
   },
   "schemaVersion": 1,
