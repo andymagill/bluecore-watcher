@@ -3,23 +3,23 @@
     {
       "delta": {
         "absolute": 1,
-        "changedAt": "2026-12-17T22:04:30.974Z",
+        "changedAt": "2026-12-24T22:05:27.208Z",
         "direction": "up",
         "kind": "scalar",
-        "percent": 12.5,
-        "previousExtractedAt": "2026-12-16T22:05:40.763Z",
-        "previousValue": 8
+        "percent": 11.11111111111111,
+        "previousExtractedAt": "2026-12-22T22:05:14.860Z",
+        "previousValue": 9
       },
-      "displayValue": "9 roles",
+      "displayValue": "10 roles",
       "failingSince": null,
       "key": "open_roles_count",
       "label": "Open Roles",
       "presenter": "metric",
       "provenance": {
         "anchor": "https://api.lever.co/v0/postings/bluecore-energy?mode=json#$.length",
-        "contentHash": "sha256:19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7",
-        "extractedAt": "2026-12-22T22:05:14.860Z",
-        "rawText": "9",
+        "contentHash": "sha256:4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "extractedAt": "2026-12-24T22:05:27.208Z",
+        "rawText": "10",
         "sourceUrl": "https://api.lever.co/v0/postings/bluecore-energy?mode=json"
       },
       "status": "ok",
@@ -29,18 +29,18 @@
         "passed": true,
         "warnings": []
       },
-      "value": 9
+      "value": 10
     }
   ],
   "entityId": "bluecore-energy",
   "label": "BlueCore Energy — Open Roles",
   "run": {
-    "completedAt": "2026-12-22T22:05:14.863Z",
-    "durationMs": 2208,
+    "completedAt": "2026-12-24T22:05:27.212Z",
+    "durationMs": 1706,
     "httpStatus": 200,
     "renderer": "static",
-    "runId": "2026-12-22T22-05-12-079Z-c4ef978",
-    "startedAt": "2026-12-22T22:05:12.655Z",
+    "runId": "2026-12-24T22-05-24-666Z-8326389",
+    "startedAt": "2026-12-24T22:05:25.506Z",
     "status": "ok"
   },
   "schemaVersion": 1,

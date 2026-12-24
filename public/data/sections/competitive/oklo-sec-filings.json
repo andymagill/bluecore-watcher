@@ -18,7 +18,7 @@
       "provenance": {
         "anchor": "https://data.sec.gov/submissions/CIK0001849056.json#$.filings.recent.form[0]",
         "contentHash": "sha256:4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a",
-        "extractedAt": "2026-12-22T22:05:14.897Z",
+        "extractedAt": "2026-12-24T22:05:27.295Z",
         "rawText": "4",
         "sourceUrl": "https://data.sec.gov/submissions/CIK0001849056.json"
       },
@@ -48,7 +48,7 @@
       "provenance": {
         "anchor": "https://data.sec.gov/submissions/CIK0001849056.json#$.filings.recent.filingDate[0]",
         "contentHash": "sha256:1b15890691719d46e666352a6f75ce4c0ee5b708e0d7c1139d6e80573748a151",
-        "extractedAt": "2026-12-22T22:05:14.897Z",
+        "extractedAt": "2026-12-24T22:05:27.295Z",
         "rawText": "2026-12-22",
         "sourceUrl": "https://data.sec.gov/submissions/CIK0001849056.json"
       },
@@ -78,7 +78,7 @@
       "provenance": {
         "anchor": "https://data.sec.gov/submissions/CIK0001849056.json#index@4:$.filings.recent.form[?(@ === \"8-K\")]~ items:$.filings.recent.items[4] date:$.filings.recent.filingDate[4] acc:$.filings.recent.accessionNumber[4] doc:$.filings.recent.primaryDocument[4]",
         "contentHash": "sha256:c793106fea4b427970b45ca544926af54ec781c37ae0673a6553ff7cd6bcfa1a",
-        "extractedAt": "2026-12-22T22:05:14.897Z",
+        "extractedAt": "2026-12-24T22:05:27.296Z",
         "rawText": "{\"acc\":\"0001849056-26-000055\",\"date\":\"2026-11-17\",\"doc\":\"oklo-20261111.htm\",\"items\":\"1.01,9.01\"}",
         "sourceUrl": "https://data.sec.gov/submissions/CIK0001849056.json"
       },
@@ -94,12 +94,12 @@
   "entityId": "oklo-inc",
   "label": "Oklo Inc. — Latest SEC Filing",
   "run": {
-    "completedAt": "2026-12-22T22:05:14.900Z",
-    "durationMs": 37,
+    "completedAt": "2026-12-24T22:05:27.299Z",
+    "durationMs": 87,
     "httpStatus": 200,
     "renderer": "static",
-    "runId": "2026-12-22T22-05-12-079Z-c4ef978",
-    "startedAt": "2026-12-22T22:05:14.863Z",
+    "runId": "2026-12-24T22-05-24-666Z-8326389",
+    "startedAt": "2026-12-24T22:05:27.212Z",
     "status": "ok"
   },
   "schemaVersion": 1,
